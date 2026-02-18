@@ -1,0 +1,36 @@
+<div [class.dark]="darkMode" class="calendar-wrapper">
+  <button class="theme-toggle" (click)="toggleTheme()">
+    {{ darkMode ? 'Switch to Light Mode' : 'Switch to Dark Mode' }}
+  </button>
+
+  <div class="calendar-container">
+    <div class="header">
+      <button (click)="prevMonth()">Prev</button>
+      <h2>{{ getCurrentMonthDate() | date: 'MMMM yyyy' }}</h2>
+      <button (click)="nextMonth()">Next</button>
+    </div>
+
+    <div class="week-days">
+      <div *ngFor="let day of weekDays">{{ day }}</div>
+    </div>
+
+    <div class="calendar-grid">
+      <div *ngFor="let day of getDaysInMonth()"
+           [class.empty]="!day"
+           [class.today]="day === currentDate.getDate() && currentMonth === currentDate.getMonth()"
+           [class.selected]="day === selectedDate?.getDate() && currentMonth === selectedDate?.getMonth()"
+           (click)="selectDate(day)">
+        {{ day || '' }}
+      </div>
+    </div>
+
+    <div class="selected-date" *ngIf="selectedDate">
+      <h3>{{ selectedDate | date: 'fullDate' }}</h3>
+      <textarea
+        placeholder="Add note..."
+        [(ngModel)]="notes[getNoteKey(selectedDate.getDate())]"
+        (input)="saveNote(selectedDate.getDate(), notes[getNoteKey(selectedDate.getDate())])">
+      </textarea>
+    </div>
+  </div>
+</div>

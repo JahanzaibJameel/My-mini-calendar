@@ -1,0 +1,84 @@
+.calendar-wrapper {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+  background-color: #f9f9f9;
+  color: #222;
+  min-height: 100vh;
+}
+
+.calendar-wrapper.dark {
+  background-color: #222;
+  color: #f9f9f9;
+}
+
+.theme-toggle {
+  margin-bottom: 15px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.calendar-container {
+  width: 350px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.week-days, .calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+}
+
+.week-days div {
+  font-weight: bold;
+}
+
+.calendar-grid div {
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.calendar-grid div.empty {
+  cursor: default;
+  background: transparent;
+}
+
+.calendar-grid div.today {
+  background-color: #ffeb3b;
+}
+
+.calendar-grid div.selected {
+  background-color: #2196f3;
+  color: white;
+}
+
+.selected-date {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+textarea {
+  width: 100%;
+  min-height: 60px;
+  margin-top: 5px;
+  padding: 5px;
+  font-family: inherit;
+  font-size: 14px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  resize: vertical;
+}
+
+.dark textarea {
+  background-color: #333;
+  color: #f9f9f9;
+  border: 1px solid #555;
+}
