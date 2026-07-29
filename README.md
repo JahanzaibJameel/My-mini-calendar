@@ -1,93 +1,331 @@
-# Angular Calendar with Notes
+# 📅 Angular Calendar with Notes
 
-A modern, standalone **Angular calendar application** that allows users to manage personal notes for each date. The app features seamless month navigation, persistent storage via `localStorage`, and a built-in theme switcher for dark/light mode.
+<div align="center">
+
+# 📅 Angular Calendar with Notes
+
+**A modern, standalone Angular calendar application with per-day notes, persistent local storage, responsive design, and an elegant dark/light theme.**
+
+<p>
+  <a href="https://github.com/JahanzaibJameel/My-mini-calendar">
+    <img src="https://img.shields.io/github/stars/JahanzaibJameel/My-mini-calendar?style=for-the-badge" alt="Stars" />
+  </a>
+  <a href="https://github.com/JahanzaibJameel/My-mini-calendar/network/members">
+    <img src="https://img.shields.io/github/forks/JahanzaibJameel/My-mini-calendar?style=for-the-badge" alt="Forks" />
+  </a>
+  <a href="https://github.com/JahanzaibJameel/My-mini-calendar/issues">
+    <img src="https://img.shields.io/github/issues/JahanzaibJameel/My-mini-calendar?style=for-the-badge" alt="Issues" />
+  </a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Angular-16+-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
+  <img src="https://img.shields.io/badge/TypeScript-5+-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="License" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Responsive-✔️-success?style=flat-square" />
+  <img src="https://img.shields.io/badge/Dark%20Mode-🌙-blueviolet?style=flat-square" />
+  <img src="https://img.shields.io/badge/LocalStorage-💾-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/Standalone%20Components-⚡-red?style=flat-square" />
+</p>
+
+</div>
+
+---
+
+## 📖 Overview
+
+**Angular Calendar with Notes** is a modern calendar application built with **Angular Standalone Components**. It allows users to navigate through months, select dates, and save personal notes for each day.
+
+All notes are stored securely in the browser using **LocalStorage**, ensuring they remain available even after refreshing or reopening the application. The project also includes **Dark/Light Mode**, responsive layouts, and an intuitive user interface.
 
 ---
 
 ## ✨ Features
 
-- **Month Navigation** – Easily move between months using *Prev* / *Next* buttons.
-- **Date Selection** – Click any day to select it and view or edit associated notes.
-- **Persistent Notes** – Add, edit, and save notes for each date. All notes are automatically stored in `localStorage` and persist across browser sessions.
-- **Dark / Light Mode** – Toggle between themes with a single click. The selected theme is also saved in `localStorage`.
-- **Responsive Design** – Clean, grid‑based layout that adapts to desktop and mobile screens.
-- **Today Highlight** – The current day is highlighted in yellow for quick orientation.
-- **Selected Date Highlight** – The currently selected date is clearly marked in blue.
+- 🗓️ Interactive monthly calendar
+- 📌 Click any date to create or edit notes
+- 💾 Automatic LocalStorage persistence
+- 🌙 Dark & Light theme toggle
+- 🎨 Modern and clean UI
+- 📱 Fully responsive design
+- ⭐ Today's date highlighting
+- 🔵 Selected date highlighting
+- ⚡ Fast Angular Standalone architecture
+- 🚀 Zero backend required
 
 ---
 
-## 🛠️ Built With
+## 🛠️ Tech Stack
 
-- [Angular](https://angular.io/) (v16+) – Standalone components architecture
-- TypeScript
-- HTML5 & CSS3
-- Web Storage API (`localStorage`)
+| Technology | Purpose |
+|------------|---------|
+| Angular 16+ | Frontend Framework |
+| TypeScript | Application Logic |
+| HTML5 | Markup |
+| CSS3 | Styling |
+| LocalStorage | Data Persistence |
 
 ---
 
-## 📦 Installation
+# 📂 Project Structure
 
-Follow these steps to get the app up and running locally.
-
-### Prerequisites
-
-- [Node.js](https://nodejs.org/) (v18 or later recommended)
-- npm (comes with Node.js)
-
-### Steps
-
-1. **Clone the repository**
-
-   ```bash
-   git clone https://github.com/JahanzaibJameel/My-mini-calendar
-   cd My-mini-calendar
-Install dependencies
-
-
-npm install 
-
-Run the development server
-
-
-ng serve --open
-The application will automatically open in your default browser at http://localhost:4200/.
-
-🚀 Usage
-Use the Prev and Next buttons to navigate between months.
-
-Click on any date cell to select it.
-
-A text area will appear below the calendar. Type your note for the selected date – it is saved automatically.
-
-Click the theme toggle button (usually a sun/moon icon) to switch between light and dark modes. Your preference is remembered the next time you visit.
-
-📁 Project Structure
-
+```text
 src/
- └─ app/
-     ├─ app.component.ts       # Core logic: calendar generation, note handling, theme toggling
-     ├─ app.component.html     # Main template for the calendar UI
-     ├─ app.component.css      # Styles for the calendar, theme modes, and responsive layout
-🔮 Future Improvements
-Event Reminders – Add notifications or alarms for important notes.
+└── app/
+    ├── app.component.ts
+    ├── app.component.html
+    ├── app.component.css
+    └── app.component.spec.ts
+```
 
-Google Calendar Integration – Sync notes with Google Calendar API.
+---
 
-Mobile‑Optimised Interactions – Improve touch gestures and layout for smaller screens.
+# 🚀 Getting Started
 
-Drag & Drop Support – Rearrange notes or events visually.
+## Prerequisites
 
-Export / Import Notes – Allow backup and restore of note data.
+Before you begin, make sure you have installed:
 
-📄 License
-This project is licensed under the MIT License – see the LICENSE file for details.
+- Node.js v18+
+- npm or Yarn
+- Angular CLI
 
-🤝 Contributing
-Contributions, issues, and feature requests are welcome!
-Feel free to check the issues page or submit a pull request.
+Install Angular CLI globally:
 
-👤 Author
-Jahanzaib Jameel
+```bash
+npm install -g @angular/cli
+```
 
-⭐ Show Your Support
-If you find this project useful, please give it a ⭐ on GitHub – it helps others discover it too!
+---
+
+## Clone Repository
+
+```bash
+git clone https://github.com/JahanzaibJameel/My-mini-calendar.git
+cd My-mini-calendar
+```
+
+---
+
+## Install Dependencies
+
+Using npm:
+
+```bash
+npm install
+```
+
+Or using Yarn:
+
+```bash
+yarn install
+```
+
+---
+
+## Start Development Server
+
+```bash
+ng serve --open
+```
+
+The application will open automatically at:
+
+```
+http://localhost:4200
+```
+
+---
+
+# 📖 Usage
+
+### Navigate Between Months
+
+Use the **Previous** and **Next** buttons.
+
+### Select a Date
+
+Click any day in the calendar.
+
+### Add Notes
+
+A text area appears below the calendar.
+
+Simply type your notes.
+
+Everything is automatically saved.
+
+### Theme Switching
+
+Use the **Sun / Moon** button to switch themes.
+
+Your preference is remembered automatically.
+
+---
+
+# 🎯 Highlights
+
+✅ Persistent Notes
+
+✅ Responsive Layout
+
+✅ Dark Mode
+
+✅ Local Storage
+
+✅ Angular Standalone Components
+
+✅ Clean UI
+
+---
+
+# 📸 Screenshots
+
+> Replace these images with your own screenshots.
+
+```
+screenshots/
+├── home.png
+├── dark-mode.png
+├── note-editor.png
+└── mobile-view.png
+```
+
+---
+
+# 🧪 Running Tests
+
+```bash
+ng test
+```
+
+---
+
+# 📦 Production Build
+
+```bash
+ng build
+```
+
+Compiled files will be generated inside:
+
+```text
+dist/
+```
+
+---
+
+# 🔮 Future Improvements
+
+- ⏰ Event reminders
+- 📅 Google Calendar integration
+- ☁️ Firebase synchronization
+- 📤 Import / Export JSON
+- 📱 Better mobile gestures
+- 🧩 Drag & Drop events
+- 🔔 Browser notifications
+- 🌍 Multi-language support
+
+---
+
+# 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+
+2. Create your feature branch
+
+```bash
+git checkout -b feature/AmazingFeature
+```
+
+3. Commit your changes
+
+```bash
+git commit -m "Add AmazingFeature"
+```
+
+4. Push to GitHub
+
+```bash
+git push origin feature/AmazingFeature
+```
+
+5. Open a Pull Request
+
+---
+
+# ❓ FAQ
+
+### Are notes synced across devices?
+
+No.
+
+Notes are stored locally inside your browser using LocalStorage.
+
+---
+
+### Can I use Firebase?
+
+Yes.
+
+The application can easily be extended to support Firebase or any backend service.
+
+---
+
+### Can this become a PWA?
+
+Absolutely.
+
+Angular PWA support can be added with:
+
+```bash
+ng add @angular/pwa
+```
+
+---
+
+# 📄 License
+
+This project is licensed under the **MIT License**.
+
+See the **LICENSE** file for more information.
+
+---
+
+# 👨‍💻 Author
+
+**Jahanzaib Jameel**
+
+- GitHub: https://github.com/JahanzaibJameel
+- LinkedIn: https://linkedin.com/in/jahanzaib-jameel
+
+---
+
+# 🙏 Acknowledgements
+
+- Angular Team
+- TypeScript Team
+- Font Awesome
+- Google Fonts
+- Open Source Community
+
+---
+
+<div align="center">
+
+## ⭐ Show Your Support
+
+If you found this project helpful, please consider giving it a **⭐ Star** on GitHub.
+
+It helps others discover the project and motivates future improvements.
+
+**Made with ❤️ by Jahanzaib Jameel**
+
+</div>
