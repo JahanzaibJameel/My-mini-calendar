@@ -16,12 +16,6 @@ A modern, standalone **Angular calendar application** that allows users to manag
 
 ---
 
-| Light Mode | Dark Mode |
-|------------|-----------|
-| ![Calendar Light Mode]| ![Calendar Dark Mode] |
-
----
-
 ## 🛠️ Built With
 
 - [Angular](https://angular.io/) (v16+) – Standalone components architecture
