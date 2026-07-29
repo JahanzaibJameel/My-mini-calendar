@@ -1,4 +1,3 @@
-# 📅 Angular Calendar with Notes
 
 <div align="center">
 
